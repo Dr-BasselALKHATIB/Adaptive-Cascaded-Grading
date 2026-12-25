@@ -1,0 +1,120 @@
+{
+  "Status": "COMPLETED",
+  "Training_Responses": 807,
+  "Validation_Responses": 279,
+  "Predictors": {
+    "Pre_ASL_Risk": {
+      "Type": "Classification",
+      "Target": "ACG_Ensemble_Risk",
+      "Features": [
+        "Qwen_Score",
+        "Word_Count",
+        "Character_Count",
+        "Zero_Rubric_Ratio",
+        "Full_Rubric_Ratio",
+        "Partial_Rubric_Ratio",
+        "Rubric_Score_Std",
+        "Min_Rubric_Score",
+        "Max_Rubric_Score",
+        "Arithmetic_Error"
+      ]
+    },
+    "Post_ASL_Risk": {
+      "Type": "Classification",
+      "Target": "ACG_Ensemble_Risk",
+      "Features": [
+        "Qwen_Score",
+        "Word_Count",
+        "Character_Count",
+        "Zero_Rubric_Ratio",
+        "Full_Rubric_Ratio",
+        "Partial_Rubric_Ratio",
+        "Rubric_Score_Std",
+        "Min_Rubric_Score",
+        "Max_Rubric_Score",
+        "Arithmetic_Error",
+        "ASL_Score",
+        "ASL_Zero_Rubric_Ratio",
+        "ASL_Full_Rubric_Ratio",
+        "ASL_Partial_Rubric_Ratio",
+        "ASL_Rubric_Score_Std",
+        "ASL_Min_Rubric_Score",
+        "ASL_Max_Rubric_Score",
+        "ASL_Arithmetic_Error",
+        "Ensemble_Score",
+        "Model_Score_Disagreement",
+        "Model_Score_Signed_Difference",
+        "Model_Difference_Zero_Rubric_Ratio",
+        "Model_Difference_Full_Rubric_Ratio",
+        "Model_Difference_Partial_Rubric_Ratio",
+        "Model_Difference_Rubric_Score_Std",
+        "Model_Difference_Min_Rubric_Score",
+        "Model_Difference_Max_Rubric_Score"
+      ]
+    },
+    "Post_ASL_Error": {
+      "Type": "Regression",
+      "Target": "ACG_Ensemble_Absolute_Error",
+      "Features": [
+        "Qwen_Score",
+        "Word_Count",
+        "Character_Count",
+        "Zero_Rubric_Ratio",
+        "Full_Rubric_Ratio",
+        "Partial_Rubric_Ratio",
+        "Rubric_Score_Std",
+        "Min_Rubric_Score",
+        "Max_Rubric_Score",
+        "Arithmetic_Error",
+        "ASL_Score",
+        "ASL_Zero_Rubric_Ratio",
+        "ASL_Full_Rubric_Ratio",
+        "ASL_Partial_Rubric_Ratio",
+        "ASL_Rubric_Score_Std",
+        "ASL_Min_Rubric_Score",
+        "ASL_Max_Rubric_Score",
+        "ASL_Arithmetic_Error",
+        "Ensemble_Score",
+        "Model_Score_Disagreement",
+        "Model_Score_Signed_Difference",
+        "Model_Difference_Zero_Rubric_Ratio",
+        "Model_Difference_Full_Rubric_Ratio",
+        "Model_Difference_Partial_Rubric_Ratio",
+        "Model_Difference_Rubric_Score_Std",
+        "Model_Difference_Min_Rubric_Score",
+        "Model_Difference_Max_Rubric_Score"
+      ]
+    }
+  },
+  "Random_Forest_Parameters": {
+    "n_estimators": 300,
+    "max_depth": 5,
+    "min_samples_leaf": 10,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "Referral_Fractions": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "Selected_Predictor": null,
+  "Historical_Test_Evaluated": false,
+  "Human_Referral_Only": true,
+  "Human_Intervention_Simulated": false,
+  "Post_Human_Grades_Computed": false,
+  "SHA256": {
+    "Step_03_Predictive_Metrics.csv": "28845f7b0b8bd5329536e9f00ada3cae9f13d6d7d447be7ef74bceaa6ffddc88",
+    "Step_03_Validation_Predictions.csv": "6ac9d3533d81e836c8d10ee8acc1ca46be2baafa91513f7645d278458e51e1eb",
+    "Step_03_Feature_Importance.csv": "85562a4559fa30c902e1fd464af08c9739f7ee6689673a3c5255e827c875cf73",
+    "Step_03_Referral_Results.csv": "891a1245c09464e5d0200ea65459c77ec5e66cda5e2ba6213572b9eedbfcb036",
+    "Step_03_Referral_Summary.csv": "5a090b323cd96d58fcced0e6c6197c61143ade8819f582e059f32ee27d65e893",
+    "Step_03_Post_ASL_Comparison.csv": "46c84798203abc1072d23fd2991fde91c07cf1fa3f3242731d365aade5f780ba"
+  }
+}

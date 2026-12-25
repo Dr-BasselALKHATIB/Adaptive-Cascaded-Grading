@@ -1,0 +1,62 @@
+{
+  "Status": "COMPLETED",
+  "Training_Responses": 807,
+  "Validation_Responses": 279,
+  "Features": [
+    "Qwen_Score",
+    "Word_Count",
+    "Character_Count",
+    "Zero_Rubric_Ratio",
+    "Full_Rubric_Ratio",
+    "Partial_Rubric_Ratio",
+    "Rubric_Score_Std",
+    "Min_Rubric_Score",
+    "Max_Rubric_Score",
+    "Arithmetic_Error"
+  ],
+  "Predictors": {
+    "Risk_Predictor": {
+      "Type": "Classification",
+      "Target": "ACG_Qwen_Risk"
+    },
+    "Benefit_Predictor": {
+      "Type": "Regression",
+      "Target": "ACG_Accuracy_Gain"
+    },
+    "Error_Predictor": {
+      "Type": "Regression",
+      "Target": "ACG_Qwen_Absolute_Error"
+    }
+  },
+  "Random_Forest_Parameters": {
+    "n_estimators": 300,
+    "max_depth": 5,
+    "min_samples_leaf": 10,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "ASL_Fractions": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "Routing_Configurations": 33,
+  "Selected_Predictor": null,
+  "Historical_Test_Evaluated": false,
+  "Human_Intervention_Simulated": false,
+  "SHA256": {
+    "Step_02_Predictive_Metrics.csv": "55e6a6c555616d5d94fc89459ed57683b6c9dc56d0d78a66facc1c31307f347f",
+    "Step_02_Validation_Predictions.csv": "b61c66974898b5e2a14df439dedcffba5012a682c6ff9d1afba27341b58d324a",
+    "Step_02_Feature_Importance.csv": "4d6adbbf8a605e50a544f5ca9c9d195816b7189c3e4b782cde340ae9d901ca5c",
+    "Step_02_Routing_Results.csv": "d00fbd07771e3e92e07931787935a3237c7493ce284a8d54e0a4b8ae3f78b627",
+    "Step_02_Routing_Summary.csv": "01962e2a60798767758af1c3ac45df201e2058161fc5ecb8d07ad1812e796aa4"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "Framework": "Adaptive Cascaded Grading",
+  "Status": "INITIAL_DESIGN",
+  "Primary_Model": "Qwen/Qwen3-4B",
+  "Secondary_Model": "saai-sa/ASL-4B-v1",
+  "Ensemble_Weights": [
+    0.5,
+    0.5
+  ],
+  "Stage_1_Features": [
+    "Qwen_Score",
+    "Word_Count",
+    "Character_Count",
+    "Zero_Rubric_Ratio",
+    "Full_Rubric_Ratio",
+    "Partial_Rubric_Ratio",
+    "Rubric_Score_Std",
+    "Min_Rubric_Score",
+    "Max_Rubric_Score",
+    "Arithmetic_Error"
+  ],
+  "Stage_2_Features": [
+    "Qwen_Score",
+    "Word_Count",
+    "Character_Count",
+    "Zero_Rubric_Ratio",
+    "Full_Rubric_Ratio",
+    "Partial_Rubric_Ratio",
+    "Rubric_Score_Std",
+    "Min_Rubric_Score",
+    "Max_Rubric_Score",
+    "Arithmetic_Error",
+    "ASL_Score",
+    "ASL_Zero_Rubric_Ratio",
+    "ASL_Full_Rubric_Ratio",
+    "ASL_Partial_Rubric_Ratio",
+    "ASL_Rubric_Score_Std",
+    "ASL_Min_Rubric_Score",
+    "ASL_Max_Rubric_Score",
+    "ASL_Arithmetic_Error",
+    "Ensemble_Score",
+    "Model_Score_Disagreement",
+    "Model_Score_Signed_Difference",
+    "Model_Difference_Zero_Rubric_Ratio",
+    "Model_Difference_Full_Rubric_Ratio",
+    "Model_Difference_Partial_Rubric_Ratio",
+    "Model_Difference_Rubric_Score_Std",
+    "Model_Difference_Min_Rubric_Score",
+    "Model_Difference_Max_Rubric_Score"
+  ],
+  "Risk_Threshold": 0.2,
+  "Risk_Tolerance": 1e-09,
+  "Splits": {
+    "Train": 807,
+    "Validation": 279,
+    "Test": 270
+  },
+  "Terminal_Actions": [
+    "Accept_Qwen",
+    "Accept_Ensemble",
+    "Refer_to_Human"
+  ],
+  "Human_Referral_Only": true,
+  "Simulated_Human_Intervention": false,
+  "Post_Human_Grade_Evaluation": false,
+  "Decision_Training": "Pending",
+  "Threshold_Selection": "Validation_Only",
+  "Historical_Test_Previously_Examined": true,
+  "Source_SHA256": "d05051a557370c6437224fe6d71776bb671854aba96e51f478dca2f4f9649804",
+  "Dataset_SHA256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+  "Random_Seed": 42
+}

@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+ACG_Reproduction_Results/
+Adaptive_Cascade_v1/*.csv
+Adaptive_Cascade_v1/**/*.joblib
+
+*.joblib
+*Assignments.csv
+*Validation_Predictions.csv
+ACG_Dataset.csv
