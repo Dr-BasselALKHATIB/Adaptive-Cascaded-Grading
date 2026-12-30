@@ -1,1 +1,1 @@
-Place the original ACG_Dataset.csv here locally if authorised. Do not commit it. The optional original Step_02 and Step_03 validation prediction CSV files must also remain private.
+Historical input configuration files retained for compatibility with the revised notebook. The historical selected thresholds are not the revised fold-specific thresholds. Place the authorized original ACG_Dataset.csv here locally; never commit it.

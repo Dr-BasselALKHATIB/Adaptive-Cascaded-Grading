@@ -1,0 +1,72 @@
+{
+  "Python": "3.13.18",
+  "Sklearn": "1.6.1",
+  "Dataset_SHA256": "d9db4b3d3a2465f24865375732e5e6657de7bee2117689096b55c3a087a61dcc",
+  "Seed": 42,
+  "Tolerances": [
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25
+  ],
+  "Budgets": {
+    "Efficient": [
+      0.4,
+      0.05
+    ],
+    "Balanced": [
+      0.6,
+      0.15
+    ],
+    "Reliable": [
+      0.6,
+      0.2
+    ]
+  },
+  "RF": {
+    "n_estimators": 300,
+    "max_depth": 5,
+    "min_samples_leaf": 10,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "RF2": {
+    "n_estimators": 300,
+    "max_depth": 5,
+    "min_samples_leaf": 10,
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "Validation": "Nested retrospective LOQO and course-group holdout",
+  "Limitations": [
+    "Historical exposure",
+    "Unknown student IDs",
+    "Simulated referral",
+    "Stored LLM grades; original prompt and model revision verification pending"
+  ],
+  "Outputs": {
+    "Sensitivity_0.10.csv": "7933d33b9421feb654f47d807cac6c3308337f1201f615db34486cc52ed1d305",
+    "Sensitivity_Config_0.10.csv": "00880a52074b2e765d0dd01d11f9a76492e490234dbfe9dc89f230c3e1055357",
+    "Interval_Width_Results.csv": "651806a249b90bc89ce7889403f8e5cc89c7d5bb16c57baee1b24f8865accf6c",
+    "Sensitivity_Config_0.05.csv": "3f4b6f9f7c668597e80996d83d9ca6469a7dcc2ccab17f1da4fd467b6949ad03",
+    "Human_Agreement.csv": "584d6a917f67017e4dca923674c8fc1112618e8f698ab8089cc56692e4efdeb9",
+    "Sensitivity_Config_0.25.csv": "7fd41fcac9d03041ec1eb11ca287dcc74e3c061882bf06b74a917c07d9c1f30f",
+    "Human_Disagreement.png": "89cff6bf257e65ab84c1d084287fd65a593fda06491defae39cb41350334aedd",
+    "Bootstrap.csv": "a729c6c66aa3393b4603ebe768e741475b164548159951c13d3058e2ebb3dc02",
+    "Gender_Question_Results.csv": "a5d36ce36f0159598b247b5e6f1c912d52539a146d356d8eead749905e9cb3c9",
+    "Coverage_MAE.png": "72e7a8b22ebe8a4875beba5e89ac0f4630a7bfe18a6660ea53f932d0f0730afe",
+    "Group_Configurations.csv": "4c66346c3b4fa64f315871c1bf70fc9d5263460ecc4b34ecf029ac1105c3b510",
+    "Sensitivity_All.csv": "b40ac8a54d2f239252b2268e286c5a0eba7ce8660a734fc334625a76bb6b8b25",
+    "Group_Results.csv": "81255c3b0aeacdcb97bb1f7e249555f1777e0fdd5b1a85858d385d83be3bb6d2",
+    "Question_Results.csv": "2d838b8be9918bd220dffd15a69a243da643a1d0f594fde18c69bb226a097a64",
+    "Sensitivity_0.15.csv": "75f32372e02c82ab6e47fe212989b34b42ff57bad72bbaf89c856d09910e5263",
+    "Question_Configurations.csv": "0f3d129290ba5224deedaaaa928f137b54dd7a502051b22039ff7dd1b2c0c3bf",
+    "Sensitivity_0.05.csv": "c3af2664bc4712bfb826d8b24330ed4b31c12b098aca1d2cac8700355de6c9a2",
+    "Sensitivity_Config_0.20.csv": "0f3d129290ba5224deedaaaa928f137b54dd7a502051b22039ff7dd1b2c0c3bf",
+    "Primary_Results.csv": "6a05e7d0d45436cf8a3cd577c0853edd6a6afbab18e8989eccc77927b3903c02",
+    "Sensitivity_0.20.csv": "68d102d98a392ebd8e598ed9efef4926d9c762113a88b8194597dcb182c468dd",
+    "Sensitivity_Config_0.15.csv": "ab8e507db986f7094c0c8d589872142c3e951df274e18d3e000f99c1c86abc9b",
+    "Sensitivity_0.25.csv": "9a44181f4124514b8f21136fbb81f44f8ea31b4e4df8a5f8ffd15eac211e289d"
+  }
+}
