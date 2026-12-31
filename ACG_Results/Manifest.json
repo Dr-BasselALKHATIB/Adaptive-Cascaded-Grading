@@ -43,7 +43,7 @@
     "Historical exposure",
     "Unknown student IDs",
     "Simulated referral",
-    "Stored LLM grades; original prompt and model version verification pending"
+    "Stored LLM grades; original model inference was not repeated during nested validation"
   ],
   "Outputs": {
     "Bootstrap.csv": "a729c6c66aa3393b4603ebe768e741475b164548159951c13d3058e2ebb3dc02",
