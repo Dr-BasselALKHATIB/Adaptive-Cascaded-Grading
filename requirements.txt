@@ -1,8 +1,9 @@
 numpy
 pandas
-scikit-learn==1.6.1
 scipy
-joblib
+scikit-learn==1.6.1
 statsmodels
 matplotlib
-jupyterlab
+joblib
+ipython
+jupyter

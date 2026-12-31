@@ -1,11 +1,8 @@
-__pycache__/
+*.zip
+*.joblib
 .ipynb_checkpoints/
+__pycache__/
 .venv/
 .env
-ACG_Revised_Results/
-**/ACG_Revised_Results/
-*.joblib
 *Assignments.csv
 *Validation_Predictions.csv
-ACG_Dataset.csv
-Adaptive_Cascade_v1/*.csv

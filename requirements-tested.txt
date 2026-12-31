@@ -1,3 +1,0 @@
-# Only scikit-learn version confirmed by revised execution manifest.
-# Python reported: 3.13.18. Other package versions not recorded.
-scikit-learn==1.6.1

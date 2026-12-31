@@ -1,1 +1,0 @@
-Historical input configuration files retained for compatibility with the revised notebook. The historical selected thresholds are not the revised fold-specific thresholds. Place the authorized original ACG_Dataset.csv here locally; never commit it.
